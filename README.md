@@ -68,12 +68,6 @@ Passionate about building full-stack applications, exploring new technologies an
 - 📚 **Offline Multilingual Learning Application** – AI-powered offline educational application.
 - 💪 **Workout Scheduler** – Java-based workout planning and management application.
 
-## 📊 GitHub Statistics
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=rasikatech20&show_icons=true&theme=tokyonight&hide_border=true" height="180" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=rasikatech20&layout=compact&theme=tokyonight&hide_border=true" height="180" />
-</p>
 
 ## 🔗 Connect With Me
 
