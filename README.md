@@ -72,9 +72,7 @@ Passionate about building full-stack applications, exploring new technologies an
 
 ## 📊 GitHub Statistics
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=rasikatech20&show_icons=true&theme=tokyonight&hide_border=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=rasikatech20&layout=compact&theme=tokyonight&hide_border=true)
+\<p align="center">   \<img src="[https://github-stats-extended.vercel.app/api?username=rasikatech20&show_icons=true&theme=tokyonight&hide_border=true](https://github-stats-extended.vercel.app/api?username=rasikatech20\&show_icons=true\&theme=tokyonight\&hide_border=true)" height="180" />   \<img src="[https://github-stats-extended.vercel.app/api/top-langs/?username=rasikatech20&layout=compact&theme=tokyonight&hide_border=true](https://github-stats-extended.vercel.app/api/top-langs/?username=rasikatech20\&layout=compact\&theme=tokyonight\&hide_border=true)" height="180" /> \</p>
 
 ---
 
@@ -85,7 +83,7 @@ Passionate about building full-stack applications, exploring new technologies an
 
 ## 🧩 LeetCode
 
-[![LeetCode Stats](https://leetcard.jacoblin.cool/YOUR_LEETCODE_USERNAME?theme=dark)](https://leetcode.com/rasika_12345/)
+[![LeetCode Stats](https://leetcard.jacoblin.cool/rasika_12345?theme=dark)](https://leetcode.com/rasika_12345/)
 
 [![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/rasika_12345/)
 ---
